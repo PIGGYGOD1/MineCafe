@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact MineCafe — Find us in Block City. Get in touch via email or visit us for artisan coffee in our Minecraft-inspired café.">
+  <title>Contact — MineCafe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body class="contact-page">
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- Three.js End Dimension Background -->
+<canvas id="end-canvas" aria-hidden="true"></canvas>
+
+<!-- ── Navbar ─────────────────────────────────────── -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="MineCafe Home">
+    <div class="nav-logo-icon" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <span class="nav-logo-text">Mine<span>Cafe</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-drawer" role="navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="menu.html">Menu</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ══════════════ CONTACT CONTENT ══════════════ -->
+<div class="contact-content">
+
+  <!-- Hero — The End -->
+  <header class="contact-hero">
+    <span class="section-label contact-hero-label">✦ The End Dimension</span>
+    <h1 class="contact-hero-title">Find Us<br>In The Void</h1>
+    <p class="contact-hero-subtitle">
+      We exist somewhere between the Overworld and the stars.
+      Come visit us — your next great cup awaits beyond the portal.
+    </p>
+  </header>
+
+  <!-- ══════════════ CONTACT GRID ══════════════ -->
+  <section class="contact-section" id="contact-info">
+    <div class="contact-grid">
+
+      <!-- Info Panel (Left) -->
+      <div class="contact-info-panel">
+
+        <!-- Location -->
+        <div class="info-card reveal">
+          <div class="info-card-top">
+            <div class="info-icon" aria-hidden="true">📍</div>
+            <div>
+              <span class="info-label">Location</span>
+              <p class="info-value">42 Sector 17, Block City</p>
+            </div>
+          </div>
+          <p class="info-detail">
+            Near the Overworld spawn point. Look for the glowing lanterns and oak wood entrance.
+            We're hard to miss — just follow the smell of fresh coffee.
+          </p>
+        </div>
+
+        <!-- Email -->
+        <div class="info-card reveal">
+          <div class="info-card-top">
+            <div class="info-icon" aria-hidden="true">✉️</div>
+            <div>
+              <span class="info-label">Email</span>
+              <a class="info-value" href="mailto:servjetsingh@gmail.com" style="color:var(--end-light);text-decoration:none">
+                servjetsingh@gmail.com
+              </a>
+            </div>
+          </div>
+          <p class="info-detail">
+            Send us a message, a question, or even a Minecraft seed you love.
+            We respond within 24 hours — faster than a redstone clock.
+          </p>
+        </div>
+
+        <!-- Phone -->
+        <div class="info-card reveal">
+          <div class="info-card-top">
+            <div class="info-icon" aria-hidden="true">📞</div>
+            <div>
+              <span class="info-label">Phone</span>
+              <p class="info-value">+91 98765 43210</p>
+            </div>
+          </div>
+          <p class="info-detail">
+            Call us to reserve a spot or ask about our seasonal specials.
+            Available during business hours — no Ghast interference.
+          </p>
+        </div>
+
+        <!-- Hours -->
+        <div class="info-card reveal">
+          <div class="info-card-top">
+            <div class="info-icon" aria-hidden="true">🕐</div>
+            <div>
+              <span class="info-label">Opening Hours</span>
+              <p class="info-value">Open All Week</p>
+            </div>
+          </div>
+          <div class="hours-grid">
+            <span class="hours-day">Monday – Friday</span>
+            <span class="hours-time">7:00 AM – 10:00 PM</span>
+            <span class="hours-day">Saturday</span>
+            <span class="hours-time">8:00 AM – 11:00 PM</span>
+            <span class="hours-day">Sunday</span>
+            <span class="hours-time">9:00 AM – 9:00 PM</span>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="map-card reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d109843.21568!2d76.7179!3d30.7333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fed0be66ec96b%3A0xa5ff67f9527be24!2sChandigarh%2C%20Punjab!5e0!3m2!1sen!2sin!4v1698765432100!5m2!1sen!2sin"
+            title="MineCafe Location Map"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="map-card-body">
+            <p>📍 42 Sector 17, Block City, Chandigarh – 160017, India</p>
+          </div>
+        </div>
+
+      </div><!-- /contact-info-panel -->
+
+      <!-- Contact Form (Right) -->
+      <div class="contact-form-panel reveal reveal-delay-2">
+        <h2 class="form-title">Send a Message</h2>
+        <p class="form-subtitle">
+          Drop us a note. Whether it's feedback, a collab idea, or just telling us your favourite brew —
+          we love hearing from the community.
+        </p>
+
+        <form class="contact-form" action="mailto:servjetsingh@gmail.com" method="get" enctype="text/plain" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Your Name</label>
+              <input class="form-input"
+                     type="text"
+                     id="contact-name"
+                     name="name"
+                     placeholder="Steve or Alex?"
+                     required
+                     autocomplete="given-name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Email Address</label>
+              <input class="form-input"
+                     type="email"
+                     id="contact-email"
+                     name="email"
+                     placeholder="you@overworld.com"
+                     required
+                     autocomplete="email">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-subject">Subject</label>
+            <input class="form-input"
+                   type="text"
+                   id="contact-subject"
+                   name="subject"
+                   placeholder="What's on your mind?"
+                   required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-message">Message</label>
+            <textarea class="form-textarea"
+                      id="contact-message"
+                      name="body"
+                      placeholder="Tell us anything — feedback, ideas, favourite Minecraft stories..."
+                      required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit" id="contact-submit-btn">
+            <span>✦ Send Message</span>
+          </button>
+        </form>
+
+      </div><!-- /contact-form-panel -->
+    </div><!-- /contact-grid -->
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" aria-label="MineCafe">
+          <div class="nav-logo-icon" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <span class="nav-logo-text">Mine<span>Cafe</span></span>
+        </a>
+        <p>Where every sip is an adventure. Brewed with passion, inspired by the blocks that built our world.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <p>☕ Coffee Brews</p>
+        <p>🧊 Cold Beverages</p>
+        <p>🍞 Snacks &amp; Bites</p>
+        <p>✨ Seasonal Specials</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📍 42 Sector 17, Block City</p>
+        <p>📞 +91 98765 43210</p>
+        <a href="mailto:servjetsingh@gmail.com">✉ servjetsingh@gmail.com</a>
+        <p>🕐 Mon–Fri: 7am – 10pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="footer-year"></span> MineCafe. All rights reserved.</p>
+      <p>Crafted with ❤ and ☕</p>
+    </div>
+  </footer>
+
+</div><!-- /contact-content -->
+
+<div class="page-transition" aria-hidden="true">
+  <div class="transition-portal"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/global.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MineCafe — A premium Minecraft-inspired café where every sip is an adventure. Artisan coffee, cold brews, and voxel-themed snacks.">
+  <meta property="og:title" content="MineCafe — Craft Your Perfect Brew">
+  <meta property="og:description" content="Where voxel worlds meet artisan coffee. Explore dimensions of flavour.">
+  <title>MineCafe — Craft Your Perfect Brew</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ── Navbar ─────────────────────────────────────── -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="MineCafe Home">
+    <div class="nav-logo-icon" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <span class="nav-logo-text">Mine<span>Cafe</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-drawer" role="navigation" aria-label="Mobile navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="menu.html">Menu</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ══════════════ HERO — OVERWORLD ══════════════ -->
+<section class="hero" aria-label="MineCafe hero section">
+  <canvas id="home-canvas" aria-hidden="true"></canvas>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="time-badge" aria-hidden="true">
+    <span class="time-indicator" id="time-indicator"></span>
+    <span id="time-text">☀ DAY</span>
+  </div>
+
+  <div class="hero-content">
+    <span class="section-label hero-label">✦ Welcome to the Overworld</span>
+    <h1 class="hero-title">
+      Mine<span class="highlight">Cafe</span><br>
+      — Craft Your Brew —
+    </h1>
+    <p class="hero-tagline">
+      Where voxel worlds meet artisan coffee.<br>
+      Explore dimensions of flavour.
+    </p>
+    <div class="hero-btns">
+      <a href="menu.html" id="hero-menu-btn" class="btn btn-primary">☕&nbsp; Explore Menu</a>
+      <a href="about.html" id="hero-about-btn" class="btn btn-ghost">Our Story &nbsp;→</a>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">
+    <span>SCROLL</span>
+    <span class="scroll-arrow">↓</span>
+  </div>
+</section>
+
+<!-- ══════════════ FEATURED ITEMS ══════════════ -->
+<section class="section featured" id="featured">
+  <div class="reveal">
+    <span class="section-label" style="color:var(--grass-light)">✦ Fan Favourites</span>
+    <h2 class="section-title">Best Sellers</h2>
+    <p class="section-subtitle">Our most-loved drops — each one crafted like a legendary item.</p>
+  </div>
+
+  <div class="featured-grid">
+    <article class="featured-card reveal reveal-delay-1">
+      <div class="featured-card-emoji">☕</div>
+      <div class="featured-card-body">
+        <h3>Diamond Drip Coffee</h3>
+        <p>Slow-dripped for 12 hours. Crystal-clear clarity and unmatched smoothness — our rarest brew.</p>
+        <div class="featured-card-footer">
+          <span class="featured-price">₹280</span>
+          <span class="featured-tag">Staff Pick</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="featured-card reveal reveal-delay-2">
+      <div class="featured-card-emoji">🫧</div>
+      <div class="featured-card-body">
+        <h3>Phantom Float</h3>
+        <p>Vanilla ice cream float with shimmery blue soda. A legendary cold creation from The End.</p>
+        <div class="featured-card-footer">
+          <span class="featured-price">₹280</span>
+          <span class="featured-tag">★ Top Rated</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="featured-card reveal reveal-delay-3">
+      <div class="featured-card-emoji">🎂</div>
+      <div class="featured-card-body">
+        <h3>Diamond Ore Cake</h3>
+        <p>Blue velvet cake slice crowned with gem-like fondant decorations. Rare and worth every bite.</p>
+        <div class="featured-card-footer">
+          <span class="featured-price">₹260</span>
+          <span class="featured-tag">New Drop</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════════ ABOUT PREVIEW ══════════════ -->
+<section class="section about-preview" id="about-preview">
+  <div class="about-preview-inner">
+    <div class="about-preview-visual reveal">
+      <img src="assets/images/cafe_interior.png" alt="MineCafe warm cozy interior" loading="lazy">
+    </div>
+    <div class="about-preview-content reveal reveal-delay-2">
+      <span class="section-label" style="color:var(--wood)">✦ Our Story</span>
+      <h2 class="section-title">Built Block<br>by Block</h2>
+      <p class="section-subtitle">
+        MineCafe was born from a love of two things — great coffee and the infinite worlds of Minecraft.
+        We set out to craft a space that feels like an adventure: warm, creative, and full of surprises.
+      </p>
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-num">3+</span>
+          <p class="stat-label">Years Brewing</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">18+</span>
+          <p class="stat-label">Menu Items</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">∞</span>
+          <p class="stat-label">Possibilities</p>
+        </div>
+      </div>
+      <a href="about.html" id="about-learn-btn" class="btn btn-primary" style="margin-top:32px">Read Our Story →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ GALLERY PREVIEW ══════════════ -->
+<section class="section gallery-preview" id="gallery-preview">
+  <div class="reveal" style="text-align:center">
+    <span class="section-label" style="color:#00e5c8">✦ Creative Mode</span>
+    <h2 class="section-title">Gallery</h2>
+    <p class="section-subtitle" style="margin:0 auto">
+      A glimpse into the MineCafe universe — captured across every dimension.
+    </p>
+  </div>
+
+  <div class="gallery-preview-grid reveal">
+    <div class="gallery-preview-item">
+      <img src="assets/images/cafe_interior.png" alt="Café Interior" loading="lazy">
+      <div class="gallery-preview-overlay">🖼</div>
+    </div>
+    <div class="gallery-preview-item">
+      <img src="assets/images/signature_drink.png" alt="Signature Drink" loading="lazy">
+      <div class="gallery-preview-overlay">🖼</div>
+    </div>
+    <div class="gallery-preview-item">
+      <img src="assets/images/cafe_exterior.png" alt="Café Exterior" loading="lazy">
+      <div class="gallery-preview-overlay">🖼</div>
+    </div>
+    <div class="gallery-preview-item">
+      <img src="assets/images/latte_art.png" alt="Latte Art" loading="lazy">
+      <div class="gallery-preview-overlay">🖼</div>
+    </div>
+    <div class="gallery-preview-item">
+      <img src="assets/images/cafe_night.png" alt="Café at Night" loading="lazy">
+      <div class="gallery-preview-overlay">🖼</div>
+    </div>
+  </div>
+
+  <div class="gallery-preview-cta reveal">
+    <a href="gallery.html" id="view-gallery-btn" class="btn btn-ghost">View Full Gallery →</a>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo" aria-label="MineCafe">
+        <div class="nav-logo-icon" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <span class="nav-logo-text">Mine<span>Cafe</span></span>
+      </a>
+      <p>Where every sip is an adventure. Brewed with passion, inspired by the blocks that built our world.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <p>☕ Coffee Brews</p>
+      <p>🧊 Cold Beverages</p>
+      <p>🍞 Snacks &amp; Bites</p>
+      <p>✨ Seasonal Specials</p>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>📍 42 Sector 17, Block City</p>
+      <p>📞 +91 98765 43210</p>
+      <a href="mailto:servjetsingh@gmail.com">✉ servjetsingh@gmail.com</a>
+      <p>🕐 Mon–Fri: 7am – 10pm</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="footer-year"></span> MineCafe. All rights reserved.</p>
+    <p>Crafted with ❤ and ☕</p>
+  </div>
+</footer>
+
+<!-- Page Transition -->
+<div class="page-transition" aria-hidden="true">
+  <div class="transition-portal"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/global.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

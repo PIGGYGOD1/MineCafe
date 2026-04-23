@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MineCafe Gallery — Explore the creative world of MineCafe through stunning Minecraft-inspired images of our café, drinks, and voxel universe.">
+  <title>Gallery — MineCafe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body class="gallery-page">
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ── Navbar ─────────────────────────────────────── -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="MineCafe Home">
+    <div class="nav-logo-icon" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <span class="nav-logo-text">Mine<span>Cafe</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-drawer" role="navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="menu.html">Menu</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ══════════════ HERO — CREATIVE MODE ══════════════ -->
+<header class="gallery-hero">
+  <span class="section-label gallery-hero-label">✦ Creative Mode Active</span>
+  <h1 class="gallery-hero-title">Gallery</h1>
+  <p class="gallery-hero-subtitle">
+    Explore every dimension of MineCafe — from the Overworld to The End.
+    Each frame is a world worth discovering.
+  </p>
+  <div class="creative-badge">
+    <span class="creative-dot"></span>
+    GAME MODE: CREATIVE — FREE CAMERA ENABLED
+  </div>
+</header>
+
+<!-- ══════════════ GALLERY MASONRY GRID ══════════════ -->
+<section class="gallery-section" id="gallery" aria-label="Photo gallery">
+  <div class="gallery-masonry">
+
+    <figure class="gallery-item" tabindex="0" aria-label="Café Interior — MineCafe cozy wooden interior">
+      <img src="assets/images/cafe_interior.png"
+           alt="MineCafe cozy Minecraft-style café interior with warm wooden block walls and glowing lanterns"
+           loading="lazy"
+           width="600" height="400">
+      <div class="gallery-expand" aria-hidden="true">⛶</div>
+      <div class="gallery-tooltip">
+        <div class="tooltip-inner">🏠 Café Interior</div>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" tabindex="0" aria-label="Signature Drink — Diamond blue glowing coffee">
+      <img src="assets/images/signature_drink.png"
+           alt="Glowing blue Diamond Drip coffee in a pixelated glass, enchanted with magical sparkles"
+           loading="lazy"
+           width="600" height="800">
+      <div class="gallery-expand" aria-hidden="true">⛶</div>
+      <div class="gallery-tooltip">
+        <div class="tooltip-inner">💎 Diamond Drip Coffee</div>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" tabindex="0" aria-label="Café Exterior — Overworld building">
+      <img src="assets/images/cafe_exterior.png"
+           alt="MineCafe building exterior in Minecraft overworld biome with grass blocks and oak wood"
+           loading="lazy"
+           width="600" height="420">
+      <div class="gallery-expand" aria-hidden="true">⛶</div>
+      <div class="gallery-tooltip">
+        <div class="tooltip-inner">🌿 Café Exterior</div>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" tabindex="0" aria-label="Menu Spread — Inventory of food items">
+      <img src="assets/images/menu_spread.png"
+           alt="Minecraft inventory-style display of MineCafe menu items including coffee and pastries"
+           loading="lazy"
+           width="600" height="600">
+      <div class="gallery-expand" aria-hidden="true">⛶</div>
+      <div class="gallery-tooltip">
+        <div class="tooltip-inner">📦 Menu Inventory</div>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" tabindex="0" aria-label="Barista — Minecraft-style coffee artisan">
+      <img src="assets/images/barista.png"
+           alt="Minecraft-style blocky barista character crafting coffee at an espresso machine"
+           loading="lazy"
+           width="600" height="700">
+      <div class="gallery-expand" aria-hidden="true">⛶</div>
+      <div class="gallery-tooltip">
+        <div class="tooltip-inner">👨‍🍳 Our Barista</div>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" tabindex="0" aria-label="Café at Night — Magical nighttime exterior">
+      <img src="assets/images/cafe_night.png"
+           alt="MineCafe building at night with glowing lanterns, warm windows, and pixelated stars above"
+           loading="lazy"
+           width="600" height="450">
+      <div class="gallery-expand" aria-hidden="true">⛶</div>
+      <div class="gallery-tooltip">
+        <div class="tooltip-inner">🌙 Night at MineCafe</div>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" tabindex="0" aria-label="Latte Art — Creeper face latte">
+      <img src="assets/images/latte_art.png"
+           alt="Top-down view of latte coffee with Minecraft creeper face art in the foam"
+           loading="lazy"
+           width="600" height="600">
+      <div class="gallery-expand" aria-hidden="true">⛶</div>
+      <div class="gallery-tooltip">
+        <div class="tooltip-inner">☕ Creeper Latte Art</div>
+      </div>
+    </figure>
+
+    <figure class="gallery-item" tabindex="0" aria-label="Outdoor Seating — Cherry blossom garden">
+      <img src="assets/images/outdoor_seating.png"
+           alt="MineCafe outdoor seating area with block-style tables, pink cherry blossom trees and flowers"
+           loading="lazy"
+           width="600" height="480">
+      <div class="gallery-expand" aria-hidden="true">⛶</div>
+      <div class="gallery-tooltip">
+        <div class="tooltip-inner">🌸 Outdoor Garden</div>
+      </div>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ══════════════ LIGHTBOX ══════════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lightbox-close" id="lb-close" aria-label="Close lightbox">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lb-prev" aria-label="Previous image">&#8249;</button>
+  <div class="lightbox-inner">
+    <div class="lightbox-img-wrap">
+      <img class="lightbox-img" id="lb-img" src="" alt="Gallery image" loading="lazy">
+    </div>
+  </div>
+  <button class="lightbox-nav lightbox-next" id="lb-next" aria-label="Next image">&#8250;</button>
+  <div class="lightbox-caption">
+    <p class="lightbox-counter" id="lb-counter">1 / 8</p>
+  </div>
+</div>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo" aria-label="MineCafe">
+        <div class="nav-logo-icon" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <span class="nav-logo-text">Mine<span>Cafe</span></span>
+      </a>
+      <p>Where every sip is an adventure. Brewed with passion, inspired by the blocks that built our world.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <p>☕ Coffee Brews</p>
+      <p>🧊 Cold Beverages</p>
+      <p>🍞 Snacks &amp; Bites</p>
+      <p>✨ Seasonal Specials</p>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>📍 42 Sector 17, Block City</p>
+      <p>📞 +91 98765 43210</p>
+      <a href="mailto:servjetsingh@gmail.com">✉ servjetsingh@gmail.com</a>
+      <p>🕐 Mon–Fri: 7am – 10pm</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="footer-year"></span> MineCafe. All rights reserved.</p>
+    <p>Crafted with ❤ and ☕</p>
+  </div>
+</footer>
+
+<div class="page-transition" aria-hidden="true">
+  <div class="transition-portal"></div>
+</div>
+
+<script src="js/global.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
